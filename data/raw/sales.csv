@@ -1,0 +1,30 @@
+Date,Product,Category,Quantity,Unit Price,Region,Salesperson
+2023-01-13,Desk Chair,Furniture,1,354.32,North,Diana Prince
+2023-01-14,Air Purifier,Appliances,3,169.01,West,Charlie Davis
+2023-01-18,Sofa,Furniture,10,165.74,East,Diana Prince
+2023-01-19,Tablet,Electronics,3,452.01,South,Alice Johnson
+2023-02-01,Dining Table,Furniture,3,480.07,West,Fiona Gallagher
+2023-02-02,Toaster,Appliances,5,190.88,Central,Fiona Gallagher
+2023-03-03,Blender,Appliances,7,157.6,Central,Bob Smith
+2023-03-08,Blender,Appliances,11,85.52,West,Alice Johnson
+2023-04-01,Dining Table,Furniture,11,136.98,Central,Diana Prince
+2023-04-27,Laptop,Electronics,1,802.37,West,Fiona Gallagher
+2023-06-24,Coffee Maker,Appliances,1,271.66,West,Bob Smith
+2023-07-02,Sofa,Furniture,11,186.61,East,Alice Johnson
+2023-07-03,Pens,Office Supplies,11,14.46,Central,Charlie Davis
+2023-07-10,Notebook,Office Supplies,11,30.96,Central,Alice Johnson
+2023-07-29,Smartwatch,Electronics,14,207.28,South,Charlie Davis
+2023-08-27,Stapler,Office Supplies,13,43.66,South,Charlie Davis
+2023-09-08,Bookshelf,Furniture,8,136.11,South,Edward Norton
+2023-09-09,Dining Table,Furniture,4,203.66,South,Diana Prince
+2023-09-13,Whiteboard,Office Supplies,10,11.89,South,Charlie Davis
+2023-09-14,Dining Table,Furniture,7,528.33,East,Fiona Gallagher
+2023-09-14,Desk Chair,Furniture,12,420.69,South,Fiona Gallagher
+2023-09-14,Sofa,Furniture,5,127.01,Central,Charlie Davis
+2023-10-09,Printer Paper,Office Supplies,3,14.94,North,Fiona Gallagher
+2023-11-12,Headphones,Electronics,12,615.43,South,Bob Smith
+2023-11-12,Laptop,Electronics,11,966.9,Central,Fiona Gallagher
+2023-11-12,Printer Paper,Office Supplies,7,47.94,East,Charlie Davis
+2023-11-16,Blender,Appliances,11,281.78,North,Diana Prince
+2023-11-27,Dining Table,Furniture,5,216.39,East,Alice Johnson
+2023-12-18,Headphones,Electronics,15,359.05,South,Fiona Gallagher
